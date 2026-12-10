@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Anujna K</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="site-title">Anujna K</a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <nav aria-label="Main navigation">
+        <ul id="nav-menu" class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>Contact</h1>
+      <p>Use the links below or submit the form to test client-side validation.</p>
+    </section>
+
+    <section class="section two-col">
+      <!-- Direct Contact Details -->
+      <div class="box">
+        <h2>Direct Links</h2>
+        <table class="info-table">
+          <tbody>
+            <tr>
+              <th scope="row">Email</th>
+              <td><span class="placeholder">anujna27116k@gmail.com</span></td>
+            </tr>
+            <tr>
+              <th scope="row">GitHub</th>
+              <td><span class="placeholder">https://github.com/Anujna27</span></td>
+            </tr>
+            <tr>
+              <th scope="row">LinkedIn</th>
+              <td><span class="placeholder">www.linkedin.com/in/anujnak27</span></td>
+            </tr>
+            <tr>
+              <th scope="row">College</th>
+              <td>Canara Engineering College (VTU)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="box">
+        <h2>Send a Message</h2>
+        <form id="contact-form" novalidate>
+          <div id="form-status" class="form-message" role="status" aria-live="polite"></div>
+
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+            <span id="name-error" class="error-text"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <span id="email-error" class="error-text"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+            <span id="subject-error" class="error-text"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message (at least 10 characters)" required></textarea>
+            <span id="message-error" class="error-text"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <span>Anujna K &middot; Canara Engineering College (VTU)</span>
+      <span><a href="index.html">Home</a> &middot; <a href="resume.html">Resume</a> &middot; <a href="biodata.html">Bio-data</a></span>
+    </div>
+  </footer>
+</body>
+</html>
