@@ -22,15 +22,12 @@
       </nav>
     </div>
   </header>
-
   <main class="container">
     <section class="section">
       <h1>Contact</h1>
       <p>Use the links below or submit the form to test client-side validation.</p>
     </section>
-
     <section class="section two-col">
-      <!-- Direct Contact Details -->
       <div class="box">
         <h2>Direct Links</h2>
         <table class="info-table">
@@ -54,43 +51,35 @@
           </tbody>
         </table>
       </div>
-
-      <!-- Contact Form -->
       <div class="box">
         <h2>Send a Message</h2>
         <form id="contact-form" novalidate>
           <div id="form-status" class="form-message" role="status" aria-live="polite"></div>
-
           <div class="form-group">
             <label for="name">Name</label>
             <input type="text" id="name" name="name" placeholder="Your full name" required>
             <span id="name-error" class="error-text"></span>
           </div>
-
           <div class="form-group">
             <label for="email">Email</label>
             <input type="email" id="email" name="email" placeholder="you@example.com" required>
             <span id="email-error" class="error-text"></span>
           </div>
-
           <div class="form-group">
             <label for="subject">Subject</label>
             <input type="text" id="subject" name="subject" placeholder="Subject" required>
             <span id="subject-error" class="error-text"></span>
           </div>
-
           <div class="form-group">
             <label for="message">Message</label>
             <textarea id="message" name="message" placeholder="Write your message (at least 10 characters)" required></textarea>
             <span id="message-error" class="error-text"></span>
           </div>
-
           <button type="submit" class="btn btn-primary">Submit</button>
         </form>
       </div>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="container footer-bar">
       <span>Anujna K &middot; Canara Engineering College (VTU)</span>

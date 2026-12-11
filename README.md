@@ -35,10 +35,14 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Deploying to GitHub Pages
+## Deploying to Render
 
-1. Push all files to a GitHub repository (`main` branch).
-2. Open **Settings → Pages** in the repository.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose the `main` branch and `/ (root)` directory, then click **Save**.
-5. Your site will be published at `https://<your-username>.github.io/<repo-name>/`.
+This repository includes a `render.yaml` Blueprint for deploying the site as a Render Static Site.
+
+1. Push the repository, including `render.yaml`, to GitHub.
+2. In the [Render Dashboard](https://dashboard.render.com/), select **New > Blueprint**.
+3. Connect this GitHub repository and select the branch containing `render.yaml`.
+4. Review the `portfolio-anujna` Static Site service and select **Apply**.
+5. When deployment finishes, open the `onrender.com` URL shown in the service dashboard.
+
+The site is static, so no build tools or environment variables are required.
